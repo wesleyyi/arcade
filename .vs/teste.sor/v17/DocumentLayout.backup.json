@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wesley\\source\\repos\\teste.sor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09CC42F2-FD35-456D-B646-56BC53C06272}|teste.sor\\teste.sor.csproj|c:\\users\\wesley\\source\\repos\\teste.sor\\teste.sor\\factories\\gamefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09CC42F2-FD35-456D-B646-56BC53C06272}|teste.sor\\teste.sor.csproj|solutionrelative:teste.sor\\factories\\gamefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Wesley\\source\\repos\\teste.sor\\teste.sor\\Factories\\GameFactory.cs",
+              "RelativeDocumentMoniker": "teste.sor\\Factories\\GameFactory.cs",
+              "ToolTip": "C:\\Users\\Wesley\\source\\repos\\teste.sor\\teste.sor\\Factories\\GameFactory.cs",
+              "RelativeToolTip": "teste.sor\\Factories\\GameFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:49:55.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

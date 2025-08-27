@@ -1,0 +1,14 @@
+C:\Users\Wesley\source\repos\Arcade\arcade\bin\Debug\net8.0-windows\arcade.exe
+C:\Users\Wesley\source\repos\Arcade\arcade\bin\Debug\net8.0-windows\arcade.deps.json
+C:\Users\Wesley\source\repos\Arcade\arcade\bin\Debug\net8.0-windows\arcade.runtimeconfig.json
+C:\Users\Wesley\source\repos\Arcade\arcade\bin\Debug\net8.0-windows\arcade.dll
+C:\Users\Wesley\source\repos\Arcade\arcade\bin\Debug\net8.0-windows\arcade.pdb
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\arcade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\arcade.AssemblyInfoInputs.cache
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\arcade.AssemblyInfo.cs
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\arcade.csproj.CoreCompileInputs.cache
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\arcade.dll
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\refint\arcade.dll
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\arcade.pdb
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\arcade.genruntimeconfig.cache
+C:\Users\Wesley\source\repos\Arcade\arcade\obj\Debug\net8.0-windows\ref\arcade.dll

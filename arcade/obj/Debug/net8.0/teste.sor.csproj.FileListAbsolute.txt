@@ -1,0 +1,14 @@
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\bin\Debug\net8.0\teste.sor.exe
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\bin\Debug\net8.0\teste.sor.deps.json
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\bin\Debug\net8.0\teste.sor.runtimeconfig.json
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\bin\Debug\net8.0\teste.sor.dll
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\bin\Debug\net8.0\teste.sor.pdb
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\teste.sor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\teste.sor.AssemblyInfoInputs.cache
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\teste.sor.AssemblyInfo.cs
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\teste.sor.csproj.CoreCompileInputs.cache
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\teste.sor.dll
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\refint\teste.sor.dll
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\teste.sor.pdb
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\teste.sor.genruntimeconfig.cache
+C:\Users\Wesley\source\repos\teste.sor\teste.sor\obj\Debug\net8.0\ref\teste.sor.dll
